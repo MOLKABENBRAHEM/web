@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0b0909">
+
+    <title>Menu | Pizza Pete's</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/menu.css">
+
+    <script src="/js/menu.js" defer></script>
+</head>
+
+<body class="menu-page">
+
+<header class="menu-navbar">
+    <a href="/" class="brand">PIZZA <span>PETE'S</span></a>
+
+    <nav>
+        <a href="/">Accueil</a>
+        <a href="/menu.html" class="active">Menu</a>
+        <a href="/#about">Notre histoire</a>
+    </nav>
+
+    <div class="menu-actions">
+        <button class="nav-action favorite-nav" id="favoritesToggle"
+                type="button" aria-label="Afficher mes favoris">
+            ♡ <span>Favoris</span>
+            <b id="favoriteCount">0</b>
+        </button>
+
+        <button class="nav-action cart-nav" id="openCart"
+                type="button" aria-label="Ouvrir le panier">
+            🛒 <span>Panier</span>
+            <b id="cartCount">0</b>
+        </button>
+
+        <a href="/auth.html" class="order-link">
+            MON COMPTE <span>↗</span>
+        </a>
+    </div>
+</header>
+
+<main>
+
+    <section class="menu-hero">
+        <div class="hero-background-glow"></div>
+        <div class="hero-grid"></div>
+
+        <div class="hero-text">
+            <span class="eyebrow">✦ L'ART DE LA PIZZA ITALIENNE</span>
+
+            <h1>
+                TASTE<br>
+                <span>THE MAGIC.</span>
+            </h1>
+
+            <p>
+                Des ingrédients frais, des saveurs généreuses
+                et une passion italienne dans chaque bouchée.
+            </p>
+
+            <a href="#menu-content" class="hero-link">
+                DÉCOUVRIR LE MENU <span>↓</span>
+            </a>
+        </div>
+
+        <div class="hero-visual">
+            <div class="hero-ring ring-one"></div>
+            <div class="hero-ring ring-two"></div>
+            <div class="hero-pizza-glow"></div>
+
+            <img
+                src="/images/pizzas/margherita.jpg"
+                alt="Pizza Margherita"
+                class="hero-pizza"
+            >
+
+            <span class="hero-tag tag-one">FRESH ✦</span>
+            <span class="hero-tag tag-two">ITALIAN ✦</span>
+            <span class="hero-tag tag-three">DELICIOUS ✦</span>
+        </div>
+
+        <div class="hero-footer">
+            <span>MADE WITH PASSION</span>
+            <span>AUTHENTIC ITALIAN TASTE</span>
+            <span>FRESH INGREDIENTS</span>
+        </div>
+    </section>
+
+    <section class="menu-intro" id="menu-content">
+        <span class="eyebrow">IL NOSTRO MENU</span>
+
+        <h2>
+            DISCOVER OUR<br>
+            <span>DELICIOUS WORLD.</span>
+        </h2>
+
+        <p>Choisissez votre prochaine expérience gourmande.</p>
+    </section>
+
+    <section class="category-navigation">
+        <button class="filter-btn active" data-filter="all">TOUT</button>
+        <button class="filter-btn" data-filter="pizzas">PIZZAS</button>
+        <button class="filter-btn" data-filter="drinks">DRINKS</button>
+        <button class="filter-btn" data-filter="extras">EXTRAS</button>
+        <button class="filter-btn" data-filter="desserts">DESSERTS</button>
+        <button class="filter-btn" data-filter="offers">OFFERS</button>
+    </section>
+
+    <div class="menu-search">
+        <span>⌕</span>
+        <input
+            type="search"
+            id="menuSearch"
+            placeholder="Rechercher un produit..."
+        >
+    </div>
+
+    <section class="menu-catalog">
+
+        <div class="category-section" id="section-pizzas" data-section="pizzas">
+            <div class="category-heading">
+                <span>01 / OUR SIGNATURES</span>
+                <h2>THE <em>PIZZAS.</em></h2>
+                <p>La vera passione italiana.</p>
+            </div>
+            <div class="product-grid" id="pizzaProducts"></div>
+        </div>
+
+        <div class="category-section" id="section-drinks" data-section="drinks">
+            <div class="category-heading">
+                <span>02 / FRESH MOMENTS</span>
+                <h2>THE <em>DRINKS.</em></h2>
+                <p>Une touche de fraîcheur.</p>
+            </div>
+            <div class="product-grid" id="drinkProducts"></div>
+        </div>
+
+        <div class="category-section" id="section-extras" data-section="extras">
+            <div class="category-heading">
+                <span>03 / EXTRA LOVE</span>
+                <h2>THE <em>EXTRAS.</em></h2>
+                <p>La petite touche en plus.</p>
+            </div>
+            <div class="product-grid" id="extraProducts"></div>
+        </div>
+
+        <div class="category-section" id="section-desserts" data-section="desserts">
+            <div class="category-heading">
+                <span>04 / SWEET MOMENTS</span>
+                <h2>THE <em>DESSERTS.</em></h2>
+                <p>Une fin délicieusement italienne.</p>
+            </div>
+            <div class="product-grid" id="dessertProducts"></div>
+        </div>
+
+        <div class="category-section" id="section-offers" data-section="offers">
+            <div class="category-heading">
+                <span>05 / SPECIAL EXPERIENCES</span>
+                <h2>THE <em>OFFERS.</em></h2>
+                <p>Plus de plaisir à partager.</p>
+            </div>
+            <div class="product-grid" id="offerProducts"></div>
+        </div>
+
+        <p id="noResults" class="no-results" hidden>
+            Aucun produit trouvé.
+        </p>
+
+    </section>
+
+    <section class="menu-ending">
+        <span>YOUR ITALIAN MOMENT STARTS HERE</span>
+
+        <h2>
+            GOOD FOOD.<br>
+            <em>GOOD MOOD.</em>
+        </h2>
+
+        <a href="/auth.html">ORDER YOUR FAVORITE <span>↗</span></a>
+    </section>
+
+</main>
+
+<!-- FOND DU PANIER -->
+<div class="cart-overlay" id="cartOverlay"></div>
+
+<!-- PANIER LATÉRAL -->
+<aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+
+    <div class="cart-header">
+        <div>
+            <span class="cart-eyebrow">YOUR ITALIAN SELECTION</span>
+            <h2>Mon panier <span>🛒</span></h2>
+        </div>
+
+        <button id="closeCart" class="cart-close" type="button"
+                aria-label="Fermer le panier">×</button>
+    </div>
+
+    <div class="cart-items" id="cartItems">
+        <div class="cart-empty">
+            <span>🍕</span>
+            <h3>Votre panier est vide</h3>
+            <p>Ajoutez vos créations préférées !</p>
+        </div>
+    </div>
+
+    <div class="cart-footer">
+        <div class="cart-total-line">
+            <span>Sous-total</span>
+            <strong id="cartSubtotal">0 DT</strong>
+        </div>
+
+        <div class="cart-total-line">
+            <span>Livraison</span>
+            <strong id="cartDelivery">À confirmer</strong>
+        </div>
+
+        <div class="cart-total-line total-final">
+            <span>Total produits</span>
+            <strong id="cartTotal">0 DT</strong>
+        </div>
+
+        <button id="clearCart" class="clear-cart" type="button">
+            Vider le panier
+        </button>
+
+        <a href="/auth.html" class="checkout-button" id="checkoutButton">
+            CONTINUER MA COMMANDE <span>→</span>
+        </a>
+
+        <p class="cart-note">
+            Le paiement et la livraison seront confirmés lors de la validation.
+        </p>
+    </div>
+
+</aside>
+
+<!-- MESSAGE -->
+<div class="cart-floating" id="cartNotice">
+    ✦ Produit ajouté !
+</div>
+
+</body>
+</html>

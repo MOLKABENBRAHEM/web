@@ -1,0 +1,283 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090909">
+
+    <title>Pizza Pete's | Taste the Motion</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/home.css">
+</head>
+
+<body>
+
+    <div class="ambient-light"></div>
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+        <a href="/" class="logo">PIZZA<span>PETE'S</span></a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="/" class="active">Accueil</a>
+            <a href="/menu.html">Notre menu</a>
+            <a href="#story">Notre histoire</a>
+            <a href="/auth.html" class="nav-account">Mon compte ↗</a>
+        </nav>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu">
+            <span></span><span></span>
+        </button>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero">
+
+            <video class="hero-video" autoplay muted loop playsinline
+                   poster="/images/hero/home-poster.png">
+                <source src="/videos/hero-pizza.mp4" type="video/mp4">
+            </video>
+
+            <div class="hero-shade"></div>
+
+            <div class="hero-content">
+                <p class="eyebrow"><span></span> THE ART OF REAL PIZZA</p>
+
+                <h1>
+                    NOT JUST<br>
+                    <span>PIZZA.</span>
+                    <em>PASSION.</em>
+                </h1>
+
+                <p class="hero-description">
+                    Des ingrédients frais. Une pâte artisanale.
+                    Une expérience qui se déguste avec les yeux.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="/menu.html" class="discover-link">
+                        DÉCOUVRIR LE MENU <span>↗</span>
+                    </a>
+                    <span class="hero-note">FRESHLY MADE · EVERY DAY</span>
+                </div>
+            </div>
+
+            <div class="hero-side-text">MADE WITH PASSION — SINCE DAY ONE</div>
+            <div class="hero-bottom">SCROLL TO EXPLORE <span>↓</span></div>
+
+            <!-- INGREDIENTS FLOATING -->
+            <div class="ingredient-scene hero-scene">
+
+                <img src="/images/ingredients/tomate.png"
+                     class="ingredient tomato float-one" alt="Tomate">
+
+                <img src="/images/ingredients/basilic.png"
+                     class="ingredient basil float-two" alt="Basilic">
+
+                <img src="/images/ingredients/mozzarella.png"
+                     class="ingredient cheese float-three" alt="Mozzarella">
+
+                <img src="/images/ingredients/olive.png"
+                     class="ingredient olive float-four" alt="Olives">
+
+                <img src="/images/ingredients/champignon.png"
+                     class="ingredient mushroom float-five" alt="Champignon">
+            </div>
+        </section>
+
+        <!-- MOVING STRIP -->
+        <div class="motion-strip">
+            <div class="strip-track">
+                <span>FRESH INGREDIENTS ✳</span>
+                <span>ITALIAN PASSION ✳</span>
+                <span>REAL TASTE ✳</span>
+                <span>FRESH INGREDIENTS ✳</span>
+                <span>ITALIAN PASSION ✳</span>
+                <span>REAL TASTE ✳</span>
+            </div>
+        </div>
+
+        <!-- STORY -->
+        <section class="story-section" id="story">
+
+            <div class="story-copy reveal">
+                <p class="eyebrow"><span></span> OUR PHILOSOPHY</p>
+
+                <h2>
+                    THE SECRET<br>
+                    IS IN THE<br>
+                    <span>DETAILS.</span>
+                </h2>
+
+                <p>
+                    Chaque ingrédient a son importance. Nous sélectionnons
+                    des produits frais pour créer des pizzas généreuses,
+                    gourmandes et pleines de caractère.
+                </p>
+
+                <a href="/menu.html" class="text-link">
+                    EXPLORE OUR MENU <span>↗</span>
+                </a>
+            </div>
+
+            <div class="story-visual reveal">
+                <div class="story-image-frame">
+                    <img src="/images/pizzas/margherita.jpg"
+                         alt="Pizza Margherita">
+                </div>
+
+                <div class="story-orbit orbit-one"></div>
+                <div class="story-orbit orbit-two"></div>
+
+                <span class="story-number">01 / FRESHNESS</span>
+
+                <img src="/images/ingredients/basilic.png"
+                     class="story-floating basil-story" alt="Basilic">
+
+                <img src="/images/ingredients/tomate.png"
+                     class="story-floating tomato-story" alt="Tomate">
+            </div>
+        </section>
+
+        <!-- 3D INGREDIENT EXPERIENCE -->
+        <section class="ingredients-section">
+
+            <div class="ingredients-heading reveal">
+                <p class="eyebrow"><span></span> FRESHNESS IN MOTION</p>
+                <h2>REAL FOOD.<br><span>REAL MAGIC.</span></h2>
+                <p>La fraîcheur prend vie, ingrédient après ingrédient.</p>
+            </div>
+
+            <div class="ingredient-stage" id="ingredientStage">
+
+                <div class="stage-glow"></div>
+                <div class="stage-ring ring-a"></div>
+                <div class="stage-ring ring-b"></div>
+
+                <div class="pizza-main">
+                    <img src="/images/pizzas/margherita.jpg"
+                         alt="Pizza Margherita en vedette">
+                </div>
+
+                <img src="/images/ingredients/tomate.png"
+                     class="stage-item stage-tomato" alt="Tomate">
+
+                <img src="/images/ingredients/basilic.png"
+                     class="stage-item stage-basil" alt="Basilic">
+
+                <img src="/images/ingredients/mozzarella.png"
+                     class="stage-item stage-cheese" alt="Mozzarella">
+
+                <img src="/images/ingredients/olive.png"
+                     class="stage-item stage-olive" alt="Olives">
+
+                <img src="/images/ingredients/champignon.png"
+                     class="stage-item stage-mushroom" alt="Champignons">
+
+                <span class="stage-label label-left">FRESH TOMATO</span>
+                <span class="stage-label label-right">100% PASSION</span>
+            </div>
+
+            <div class="ingredients-footer">
+                <span>01 — SELECT</span>
+                <span>02 — PREPARE</span>
+                <span>03 — ENJOY</span>
+            </div>
+        </section>
+
+        <!-- MENU -->
+        <section class="menu-section">
+
+            <div class="menu-heading reveal">
+                <div>
+                    <p class="eyebrow"><span></span> THE GOOD STUFF</p>
+                    <h2>MADE TO<br><span>MAKE YOU SMILE.</span></h2>
+                </div>
+
+                <a href="/menu.html" class="menu-all-link">
+                    VIEW FULL MENU ↗
+                </a>
+            </div>
+
+            <div class="menu-cards">
+
+                <article class="food-card reveal">
+                    <div class="food-image">
+                        <img src="/images/pizzas/margherita.jpg"
+                             alt="Margherita">
+                        <span class="food-index">01</span>
+                    </div>
+                    <div class="food-info">
+                        <span>THE CLASSIC</span>
+                        <h3>Margherita</h3>
+                        <p>Tomate · Mozzarella · Basilic</p>
+                    </div>
+                </article>
+
+                <article class="food-card reveal">
+                    <div class="food-image">
+                        <img src="/images/pizzas/capricciosa.jpg"
+                             alt="Capricciosa">
+                        <span class="food-index">02</span>
+                    </div>
+                    <div class="food-info">
+                        <span>THE ORIGINAL</span>
+                        <h3>Capricciosa</h3>
+                        <p>Une combinaison généreuse et savoureuse.</p>
+                    </div>
+                </article>
+
+                <article class="food-card reveal">
+                    <div class="food-image">
+                        <img src="/images/drinks/Berry Fizz.png"
+                             alt="Berry Fizz">
+                        <span class="food-index">03</span>
+                    </div>
+                    <div class="food-info">
+                        <span>THE REFRESHER</span>
+                        <h3>Berry Fizz</h3>
+                        <p>Une touche fruitée et rafraîchissante.</p>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- FINAL CTA -->
+        <section class="final-section">
+            <div class="final-decoration">P</div>
+
+            <p class="eyebrow"><span></span> YOUR NEXT FAVORITE</p>
+
+            <h2>HUNGRY<br>FOR <span>MORE?</span></h2>
+
+            <a href="/menu.html" class="final-link">
+                LET'S ORDER <span>↗</span>
+            </a>
+
+            <img src="/images/ingredients/basilic.png"
+                 class="final-basil" alt="">
+            <img src="/images/ingredients/tomate.png"
+                 class="final-tomato" alt="">
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <a href="/" class="logo">PIZZA<span>PETE'S</span></a>
+        <p>GOOD PIZZA. GOOD MOOD. © 2026</p>
+        <a href="#top">BACK TO TOP ↑</a>
+    </footer>
+
+    <script src="/js/home-motion.js"></script>
+</body>
+</html>
+

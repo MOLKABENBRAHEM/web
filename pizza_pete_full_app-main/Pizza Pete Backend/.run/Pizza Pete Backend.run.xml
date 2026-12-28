@@ -1,0 +1,13 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Pizza Pete Backend" type="Application" factoryName="Application">
+    <envs>
+      <env name="DB_URL" value="jdbc:postgresql://localhost:5432/pizzapetes" />
+      <env name="DB_USERNAME" value="postgres" />
+    </envs>
+    <option name="MAIN_CLASS_NAME" value="com.pizzapetes.backend.BackendApplication" />
+    <module name="pizza_pete_full_app-main" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#100d0b">
+    <title>Mon espace | Pizza Pete's</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/css/account.css">
+    <script src="/js/account.js" defer></script>
+</head>
+
+<body>
+<div class="dashboard">
+
+    <aside class="sidebar">
+        <a href="/index.html" class="brand">
+            <span class="brand-icon">P</span>
+            <span>PIZZA <b>PETE'S</b></span>
+        </a>
+
+        <div class="sidebar-profile">
+            <div class="avatar" id="avatarInitials">P</div>
+            <div>
+                <strong id="sidebarName">Mon compte</strong>
+                <small>Client Pizza Pete's</small>
+            </div>
+        </div>
+
+        <p class="nav-title">MON ESPACE</p>
+
+        <nav class="sidebar-nav">
+            <a href="#accueil" class="nav-link active">⌂ <span>Accueil</span></a>
+            <a href="#commandes" class="nav-link">▤ <span>Mes commandes</span></a>
+            <a href="#favoris" class="nav-link">♡ <span>Mes favoris</span></a>
+            <a href="#fidelite" class="nav-link">✦ <span>Fidélité</span></a>
+            <a href="#profil" class="nav-link">♙ <span>Mon profil</span></a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="/menu.html" class="order-link">＋ Commander une pizza</a>
+            <button id="logoutButton" class="logout-button">↪ Déconnexion</button>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <span class="eyebrow">BENVENUTO</span>
+                <h1>Mon espace client</h1>
+            </div>
+            <a href="/menu.html" class="top-order">Découvrir le menu <span>↗</span></a>
+        </header>
+
+        <section class="welcome-hero" id="accueil">
+            <div class="welcome-content">
+                <span class="welcome-label">✦ BENVENUTO A CASA</span>
+                <h2>Bonjour <span id="welcomeName">cher client</span> !</h2>
+                <p>
+                    Heureux de vous retrouver. Votre prochaine pizza
+                    préférée n'est qu'à quelques clics.
+                </p>
+                <a href="/menu.html" class="gold-button">Commander maintenant <span>→</span></a>
+            </div>
+
+            <div class="hero-decoration">
+                <div class="hero-circle"></div>
+
+                <!-- VIDÉO : le fichier doit être videos/3.mp4 -->
+                <video class="hero-video"
+                       autoplay
+                       muted
+                       loop
+                       playsinline
+                       preload="auto">
+                    <source src="/videos/3.mp4" type="video/mp4">
+                    Votre navigateur ne supporte pas la vidéo.
+                </video>
+
+                <div class="hero-tag">
+                    <span class="tag-star">✦</span>
+                    <div>
+                        <strong>Fatto con amore</strong>
+                        <small>La passion italienne</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats-grid">
+            <article class="stat-card">
+                <span class="stat-icon">▤</span>
+                <span class="stat-label">Mes commandes</span>
+                <strong id="totalOrders">0</strong>
+                <small>Commandes effectuées</small>
+            </article>
+
+            <article class="stat-card">
+                <span class="stat-icon">♡</span>
+                <span class="stat-label">Mes favoris</span>
+                <strong id="totalFavorites">0</strong>
+                <small>Pizzas enregistrées</small>
+            </article>
+
+            <article class="stat-card">
+                <span class="stat-icon">✦</span>
+                <span class="stat-label">Mes points</span>
+                <strong id="loyaltyPoints">0</strong>
+                <small>Points de fidélité</small>
+            </article>
+        </section>
+
+        <section class="content-grid">
+
+            <article class="panel orders-panel" id="commandes">
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">VOTRE HISTOIRE</span>
+                        <h3>Dernière commande</h3>
+                    </div>
+                    <span class="heading-icon">▤</span>
+                </div>
+
+                <div id="lastOrder" class="empty-state">
+                    <span class="empty-icon">🍕</span>
+                    <strong>Pas encore de commande</strong>
+                    <p>Votre prochaine aventure gourmande commence ici.</p>
+                    <a href="/menu.html">Voir le menu →</a>
+                </div>
+            </article>
+
+            <article class="panel loyalty-panel" id="fidelite">
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">PREMIUM EXPERIENCE</span>
+                        <h3>Votre fidélité</h3>
+                    </div>
+                    <span class="heading-icon">✦</span>
+                </div>
+
+                <div class="loyalty-card">
+                    <div class="loyalty-top">
+                        <span>CLUB PETE'S</span>
+                        <span>✦</span>
+                    </div>
+                    <strong id="loyaltyCardPoints">0 points</strong>
+                    <p>Chaque commande vous rapproche de nouvelles récompenses.</p>
+                    <div class="progress-track">
+                        <div class="progress-bar" id="loyaltyProgress"></div>
+                    </div>
+                    <small id="loyaltyMessage">Continuez à cumuler vos points !</small>
+                </div>
+            </article>
+
+        </section>
+
+        <section class="panel favorites-panel" id="favoris">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">VOS COUPS DE CŒUR</span>
+                    <h3>Mes pizzas favorites</h3>
+                </div>
+                <a href="/menu.html" class="text-link">Explorer le menu →</a>
+            </div>
+
+            <div id="favoritesList" class="favorites-empty">
+                <span>♡</span>
+                <p>Vos pizzas préférées apparaîtront ici.</p>
+            </div>
+        </section>
+
+        <section class="panel profile-panel" id="profil">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">VOS INFORMATIONS</span>
+                    <h3>Mon profil</h3>
+                </div>
+                <span class="heading-icon">♙</span>
+            </div>
+
+            <div class="profile-details">
+                <div>
+                    <small>Nom complet</small>
+                    <strong id="profileName">Chargement...</strong>
+                </div>
+                <div>
+                    <small>Adresse e-mail</small>
+                    <strong id="profileEmail">Chargement...</strong>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <span>© 2026 PIZZA PETE'S</span>
+            <span>Fatto con amore in Italia ✦</span>
+        </footer>
+
+    </main>
+</div>
+</body>
+</html>
